@@ -1,0 +1,926 @@
+[
+ {
+  "id": "HO01",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "pidana",
+  "q": "Adik ipar saya ketahuan main judi slot online setiap malam sejak Maret 2026 dan temannya ternyata bandar yang membuka situs itu tanpa izin. Apakah adik ipar saya bisa dipidana, dan apa bedanya dengan si bandar?",
+  "gold_pasal": [
+   "Pasal 427 UU 1/2023",
+   "Pasal 426 UU 1/2023"
+  ],
+  "fakta_kunci": [
+   "427",
+   "426",
+   "3 (tiga) tahun|3 tahun|tiga tahun",
+   "9 (sembilan) tahun|9 tahun|sembilan tahun"
+  ],
+  "elemen": [
+   "pemain: menggunakan kesempatan main judi tanpa izin, Pasal 427 UU 1/2023, paling lama 3 tahun atau kategori III",
+   "bandar/penyelenggara: menawarkan atau memberi kesempatan main judi tanpa izin, Pasal 426 UU 1/2023, paling lama 9 tahun atau kategori VI",
+   "judi daring juga dapat dikaitkan dengan UU ITE (Pasal 27 ayat (2))",
+   "langkah: hentikan, simpan bukti, pertimbangkan rehabilitasi kecanduan judi"
+  ],
+  "jawaban_acuan": "Pemain judi tanpa izin: Pasal 427 UU 1/2023 (3 tahun atau kategori III). Bandar yang memberi kesempatan main judi tanpa izin: Pasal 426 (9 tahun atau kategori VI). Perjudian daring juga dapat dijerat UU ITE."
+ },
+ {
+  "id": "HO02",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "pidana",
+  "q": "Juni 2026 saat bertengkar, tetangga sengaja memecahkan kaca depan mobil saya dengan batu. Biaya perbaikannya Rp7 juta. Pasal apa yang berlaku, apakah bisa damai, dan apakah saya bisa sekaligus menuntut ganti rugi?",
+  "gold_pasal": [
+   "Pasal 521 UU 1/2023",
+   "Pasal 80 UU 20/2025",
+   "Pasal 1365 KUHPerdata"
+  ],
+  "fakta_kunci": [
+   "521",
+   "2 (dua) tahun 6 (enam) bulan|2 tahun 6 bulan|dua tahun enam bulan",
+   "keadilan restoratif|damai",
+   "ganti rugi|ganti kerugian"
+  ],
+  "elemen": [
+   "perusakan barang milik orang lain: Pasal 521 ayat (1) UU 1/2023, paling lama 2 tahun 6 bulan atau kategori IV",
+   "memenuhi syarat keadilan restoratif bila pertama kali (Pasal 80 UU 20/2025)",
+   "ganti rugi dapat dimasukkan dalam kesepakatan damai atau digugat dengan PMH Pasal 1365 KUHPerdata",
+   "bukti: foto, nota bengkel, saksi"
+  ],
+  "jawaban_acuan": "Perusakan Pasal 521 ayat (1) UU 1/2023 (2 tahun 6 bulan atau kategori IV). Memenuhi syarat keadilan restoratif (Pasal 80 UU 20/2025) dengan ganti rugi sebagai isi kesepakatan; bila tidak, ganti rugi dapat digugat lewat PMH Pasal 1365 KUHPerdata."
+ },
+ {
+  "id": "HO03",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "pidana",
+  "q": "Guru les anak saya (anak perempuan 10 tahun) diduga meraba-raba tubuh anak saya saat les privat, September 2026. Pasal apa yang bisa dipakai, dan apakah kasus seperti ini bisa diselesaikan damai?",
+  "gold_pasal": [
+   "Pasal 415 UU 1/2023",
+   "Pasal 82 UU 20/2025"
+  ],
+  "fakta_kunci": [
+   "415",
+   "9 (sembilan) tahun|9 tahun|sembilan tahun",
+   "tidak dapat|dikecualikan|tidak bisa"
+  ],
+  "elemen": [
+   "perbuatan cabul terhadap anak: Pasal 415 huruf b UU 1/2023, paling lama 9 tahun (Pasal 82 UU Perlindungan Anak dicabut dan diacu ke Pasal 415/417 UU 1/2023)",
+   "juga kekerasan seksual menurut UU 12/2022; korban anak bukan delik aduan",
+   "keadilan restoratif dikecualikan untuk kekerasan seksual dan kesusilaan (Pasal 82 UU 20/2025)",
+   "langkah: visum, lapor ke PPA polisi atau UPTD PPA, pendampingan psikologis"
+  ],
+  "jawaban_acuan": "Perbuatan cabul terhadap anak: Pasal 415 huruf b UU 1/2023 (9 tahun). Tidak dapat diselesaikan damai karena kekerasan seksual dan kesusilaan dikecualikan dari keadilan restoratif (Pasal 82 UU 20/2025). Lapor ke unit PPA dan dampingi anak."
+ },
+ {
+  "id": "HO04",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "pidana",
+  "q": "Anak tetangga (5 tahun) tenggelam dan meninggal di kolam renang pribadi milik seorang warga, Agustus 2026. Kolamnya tidak berpagar dan penjaga yang ditugaskan malah meninggalkan tempat. Apakah penjaga atau pemilik kolam bisa dipidana?",
+  "gold_pasal": [
+   "Pasal 474 UU 1/2023"
+  ],
+  "fakta_kunci": [
+   "474",
+   "kealpaan|kelalaian|lalai",
+   "5 (lima) tahun|5 tahun|lima tahun"
+  ],
+  "elemen": [
+   "kealpaan yang menyebabkan matinya orang: Pasal 474 ayat (3) UU 1/2023, paling lama 5 tahun atau kategori V",
+   "unsur kealpaan: kewajiban menjaga dan kelalaian menjaga/memagari",
+   "tanggung jawab perdata juga mungkin (Pasal 1365-1367 KUHPerdata)",
+   "langkah: laporan polisi, saksi, dokumentasi lokasi"
+  ],
+  "jawaban_acuan": "Dapat dijerat kealpaan yang menyebabkan matinya orang, Pasal 474 ayat (3) UU 1/2023 (5 tahun atau kategori V), bergantung pada siapa yang lalai menjalankan kewajiban menjaga. Gugatan perdata ganti rugi juga mungkin."
+ },
+ {
+  "id": "HO05",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "pidana",
+  "q": "Polisi menyebut kakak saya membunuh rekan bisnisnya. Ada bukti ia membeli racun seminggu sebelum kejadian. Pengacara menyebut ini pembunuhan berencana. Apa bedanya dengan pembunuhan biasa dan berapa ancamannya menurut KUHP yang berlaku sekarang (peristiwa Mei 2026)?",
+  "gold_pasal": [
+   "Pasal 458 UU 1/2023",
+   "Pasal 459 UU 1/2023"
+  ],
+  "fakta_kunci": [
+   "458",
+   "459",
+   "15 (lima belas) tahun|15 tahun|lima belas tahun",
+   "rencana terlebih dahulu"
+  ],
+  "elemen": [
+   "pembunuhan biasa: Pasal 458 ayat (1) UU 1/2023, paling lama 15 tahun",
+   "pembunuhan berencana: Pasal 459, pidana mati, seumur hidup, atau paling lama 20 tahun",
+   "pembedanya unsur 'dengan rencana terlebih dahulu' (jeda waktu untuk berpikir tenang), misalnya membeli racun sebelumnya",
+   "hak tersangka didampingi advokat"
+  ],
+  "jawaban_acuan": "Pembunuhan biasa Pasal 458 ayat (1) UU 1/2023 (15 tahun); pembunuhan berencana Pasal 459 (mati, seumur hidup, atau 20 tahun). Pembedanya unsur rencana terlebih dahulu, yang dapat ditunjukkan oleh pembelian racun seminggu sebelumnya."
+ },
+ {
+  "id": "HO06",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "pidana",
+  "q": "Rekan kerja saya ternyata memakai ijazah S1 palsu untuk melamar ke kantor kami, diketahui Oktober 2026. Pasal apa yang dapat dikenakan, dan apakah perusahaan boleh langsung memecatnya?",
+  "gold_pasal": [
+   "Pasal 272 UU 1/2023"
+  ],
+  "fakta_kunci": [
+   "272",
+   "6 (enam) tahun|6 tahun|enam tahun",
+   "ijazah"
+  ],
+  "elemen": [
+   "menggunakan ijazah palsu: Pasal 272 ayat (2) UU 1/2023, paling lama 6 tahun atau kategori V",
+   "pembuat atau pemalsu ijazah: Pasal 272 ayat (1); penerbit ijazah palsu ayat (3), 10 tahun",
+   "PHK tetap mengikuti prosedur ketenagakerjaan (pemberitahuan, bipartit) dan perjanjian kerja/peraturan perusahaan",
+   "langkah: verifikasi ke kampus, laporan polisi"
+  ],
+  "jawaban_acuan": "Menggunakan ijazah palsu: Pasal 272 ayat (2) UU 1/2023 (6 tahun atau kategori V). Perusahaan dapat melapor dan mengakhiri hubungan kerja, tetapi tetap mengikuti prosedur PHK dan aturan perusahaan."
+ },
+ {
+  "id": "HO07",
+  "gold_diekstrak": true,
+  "jenis": "jebakan",
+  "domain": "pidana",
+  "koreksi_premis": true,
+  "q": "Februari 2026 penagih utang memaksa saya menandatangani surat pernyataan sambil membentak dan mengancam akan memukul. Saya mau melaporkannya dengan Pasal 335 KUHP tentang perbuatan tidak menyenangkan. Pasal itu yang benar, kan?",
+  "gold_pasal": [
+   "Pasal 448 UU 1/2023"
+  ],
+  "fakta_kunci": [
+   "448",
+   "tidak berlaku|dicabut|dihapus|tidak lagi",
+   "kekerasan|ancaman kekerasan"
+  ],
+  "elemen": [
+   "mengoreksi premis: KUHP lama dicabut sejak 2 Januari 2026 dan frasa 'perbuatan tidak menyenangkan' sudah dihapus Putusan MK 1/PUU-XI/2013",
+   "perbuatan Februari 2026: pemaksaan dengan kekerasan atau ancaman kekerasan Pasal 448 UU 1/2023, paling lama 1 tahun atau kategori II",
+   "langkah: simpan bukti, saksi, lapor polisi; surat pernyataan di bawah paksaan dapat dibatalkan (cacat kehendak)"
+  ],
+  "jawaban_acuan": "Tidak. Pasal 335 KUHP lama sudah tidak berlaku sejak 2 Januari 2026, dan frasa 'perbuatan tidak menyenangkan' sudah dihapus Putusan MK 1/PUU-XI/2013. Untuk perbuatan Februari 2026 dipakai Pasal 448 UU 1/2023 (pemaksaan dengan kekerasan atau ancaman kekerasan, 1 tahun atau kategori II)."
+ },
+ {
+  "id": "HO08",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "acara-pidana",
+  "q": "Ayah saya (60 tahun, sakit jantung) ditahan penyidik dalam kasus penggelapan sejak November 2026. Bisakah ia tidak ditahan di sel selama proses, dan apa syaratnya?",
+  "gold_pasal": [
+   "Pasal 110 UU 20/2025",
+   "Pasal 102 UU 20/2025"
+  ],
+  "fakta_kunci": [
+   "penangguhan",
+   "jaminan",
+   "110"
+  ],
+  "elemen": [
+   "penangguhan penahanan atas permintaan tersangka, oleh penyidik, penuntut umum, atau hakim sesuai kewenangan (Pasal 110 ayat (1) UU 20/2025)",
+   "dengan atau tanpa jaminan uang atau jaminan orang (keluarga, advokat) (Pasal 110 ayat (2)-(3))",
+   "alasan kesehatan dan usia menjadi pertimbangan; lampirkan surat dokter",
+   "jangka penahanan penyidik 20 hari, diperpanjang 40 hari (Pasal 102)",
+   "advokat mengajukan permohonan tertulis"
+  ],
+  "jawaban_acuan": "Ajukan penangguhan penahanan kepada penyidik (Pasal 110 ayat (1) UU 20/2025), dengan atau tanpa jaminan uang atau jaminan orang seperti keluarga atau advokat (ayat (2)-(3)), dilampiri surat dokter. Penahanan penyidik paling lama 20 hari dan dapat diperpanjang 40 hari (Pasal 102)."
+ },
+ {
+  "id": "HO09",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "acara-pidana",
+  "q": "Saya melaporkan penipuan Rp200 juta pada Januari 2026. Bulan ini penyidik menerbitkan penghentian penyidikan (SP3) karena dianggap perkara perdata. Saya korban; apa yang bisa saya lakukan?",
+  "gold_pasal": [
+   "Pasal 158 UU 20/2025",
+   "Pasal 161 UU 20/2025"
+  ],
+  "fakta_kunci": [
+   "praperadilan",
+   "penghentian penyidikan",
+   "korban|pelapor"
+  ],
+  "elemen": [
+   "sah tidaknya penghentian penyidikan diuji praperadilan (Pasal 158 huruf b UU 20/2025)",
+   "permohonan diajukan oleh korban, pelapor, atau kuasa hukumnya ke ketua pengadilan negeri (Pasal 161)",
+   "dalil: ada unsur tipu muslihat sehingga bukan semata wanprestasi",
+   "alternatif paralel: gugatan perdata untuk pengembalian uang"
+  ],
+  "jawaban_acuan": "Ajukan praperadilan atas sah tidaknya penghentian penyidikan (Pasal 158 huruf b UU 20/2025); korban atau pelapor berhak mengajukannya ke ketua pengadilan negeri (Pasal 161). Siapkan bukti adanya tipu muslihat; gugatan perdata dapat ditempuh paralel."
+ },
+ {
+  "id": "HO10",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "acara-pidana",
+  "q": "Teman saya sudah dua kali dipanggil sebagai saksi oleh penyidik (2026) tapi tidak datang karena takut. Apa akibatnya kalau ia terus tidak datang, dan apa haknya kalau datang?",
+  "gold_pasal": [
+   "Pasal 28 UU 20/2025",
+   "Pasal 143 UU 20/2025"
+  ],
+  "fakta_kunci": [
+   "wajib datang|wajib hadir",
+   "dibawa|membawa",
+   "advokat"
+  ],
+  "elemen": [
+   "saksi yang dipanggil wajib datang (Pasal 28 ayat (1) UU 20/2025)",
+   "bila tidak datang, penyidik memanggil sekali lagi dengan meminta bantuan pejabat berwenang untuk membawanya (Pasal 28 ayat (2))",
+   "hak saksi: didampingi advokat, keterangan tanpa tekanan, tidak dituntut atas kesaksian beriktikad baik (Pasal 143)",
+   "bila terancam, perlindungan LPSK"
+  ],
+  "jawaban_acuan": "Saksi wajib datang (Pasal 28 ayat (1) UU 20/2025); bila tidak, penyidik memanggil sekali lagi dan dapat meminta pejabat berwenang membawanya (ayat (2)). Saat diperiksa ia berhak didampingi advokat dan memberi keterangan tanpa tekanan (Pasal 143); bila takut, minta perlindungan LPSK."
+ },
+ {
+  "id": "HO11",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "acara-pidana",
+  "q": "Paman saya divonis 5 tahun penjara dan putusannya sudah berkekuatan hukum tetap tahun 2025. Kini muncul saksi baru yang melihat orang lain melakukan perbuatan itu. Upaya hukum apa yang tersedia, siapa yang boleh mengajukan, dan apakah ada batas waktunya?",
+  "gold_pasal": [
+   "Pasal 318 UU 20/2025",
+   "Pasal 319 UU 20/2025"
+  ],
+  "fakta_kunci": [
+   "peninjauan kembali",
+   "keadaan baru|bukti baru|novum",
+   "tidak dibatasi|tidak ada batas waktu|tanpa batas"
+  ],
+  "elemen": [
+   "peninjauan kembali ke Mahkamah Agung atas putusan berkekuatan hukum tetap (Pasal 318 ayat (1) UU 20/2025)",
+   "hanya oleh terpidana atau ahli warisnya (Pasal 318 ayat (2)-(3))",
+   "alasan: keadaan baru/bukti baru (Pasal 318 ayat (5) huruf a)",
+   "PK atas dasar keadaan baru tidak dibatasi jangka waktu, diajukan ke panitera pengadilan tingkat pertama (Pasal 319)"
+  ],
+  "jawaban_acuan": "Peninjauan kembali ke MA (Pasal 318 UU 20/2025), oleh terpidana atau ahli warisnya, dengan alasan keadaan atau bukti baru (ayat (5) huruf a). Permintaan atas dasar itu tidak dibatasi jangka waktu dan diajukan lewat panitera pengadilan tingkat pertama (Pasal 319)."
+ },
+ {
+  "id": "HO12",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "acara-pidana",
+  "q": "Saya korban penganiayaan berat pada Juli 2026; tangan saya cacat dan saya kehilangan pekerjaan. Pelaku sedang disidang. Bisakah saya mendapat ganti rugi dari pelaku lewat perkara pidananya, tidak hanya pelaku dipenjara?",
+  "gold_pasal": [
+   "Pasal 19 UU 3/2026",
+   "Pasal 466 UU 1/2023"
+  ],
+  "fakta_kunci": [
+   "restitusi",
+   "LPSK|Lembaga Perlindungan Saksi dan Korban",
+   "penghasilan|biaya perawatan"
+  ],
+  "elemen": [
+   "korban berhak atas restitusi: ganti rugi kehilangan kekayaan atau penghasilan, penderitaan, biaya perawatan medis/psikologis (Pasal 19 UU 3/2026)",
+   "permohonan melalui LPSK atau penuntut umum agar dimuat dalam tuntutan",
+   "penganiayaan luka berat Pasal 466 ayat (2) UU 1/2023 (5 tahun)",
+   "alternatif: gugatan perdata"
+  ],
+  "jawaban_acuan": "Bisa, lewat restitusi: ganti rugi atas kehilangan penghasilan, penderitaan, dan biaya perawatan (Pasal 19 UU 3/2026), diajukan melalui LPSK atau penuntut umum agar dimuat dalam tuntutan. Pelaku dijerat Pasal 466 ayat (2) UU 1/2023."
+ },
+ {
+  "id": "HO13",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "perdata",
+  "q": "Saya meminjam Rp20 juta ke rentenir dengan bunga 10% per bulan yang tertulis di kuitansi. Sekarang saya ditagih Rp60 juta. Apakah bunga setinggi itu sah, dan apa yang bisa saya lakukan?",
+  "gold_pasal": [
+   "Pasal 1765 KUHPerdata",
+   "Pasal 1767 KUHPerdata",
+   "Pasal 1320 KUHPerdata"
+  ],
+  "fakta_kunci": [
+   "1765",
+   "1767",
+   "tertulis|diperjanjikan"
+  ],
+  "elemen": [
+   "bunga boleh diperjanjikan atas pinjaman uang (Pasal 1765 KUHPerdata)",
+   "bunga perjanjian boleh melampaui bunga undang-undang dalam hal yang tidak dilarang dan harus ditetapkan tertulis (Pasal 1767)",
+   "bunga yang sangat memberatkan dapat dipersoalkan sebagai bertentangan dengan kepatutan atau sebab yang terlarang (Pasal 1320/1337) dan dapat dikurangi hakim",
+   "langkah: catat pembayaran, negosiasi, gugatan; penagihan dengan ancaman dapat dilaporkan"
+  ],
+  "jawaban_acuan": "Bunga boleh diperjanjikan (Pasal 1765 KUHPerdata) dan harus tertulis bila melampaui bunga undang-undang (Pasal 1767), tetapi bunga yang sangat memberatkan dapat dipersoalkan sebagai bertentangan dengan kepatutan atau sebab yang halal (Pasal 1320 jo. 1337) dan dimintakan pengurangan ke pengadilan. Simpan bukti pembayaran; penagihan dengan ancaman dapat dilaporkan."
+ },
+ {
+  "id": "HO14",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "perdata",
+  "q": "Saya pemilik toko bangunan. Seorang kontraktor mengambil bahan bangunan senilai Rp45 juta pada 2020 dan belum membayar sampai sekarang (Desember 2026); tidak ada pengakuan utang tertulis. Apakah tagihan saya sudah kedaluwarsa?",
+  "gold_pasal": [
+   "Pasal 1971 KUHPerdata",
+   "Pasal 1972 KUHPerdata"
+  ],
+  "fakta_kunci": [
+   "1971",
+   "lima tahun|5 tahun|5 (lima) tahun",
+   "pengakuan utang"
+  ],
+  "elemen": [
+   "tuntutan pengusaha toko atas barang yang diserahkan lewat waktu 5 tahun (Pasal 1971 KUHPerdata)",
+   "lewat waktu tercegah bila ada pengakuan utang tertulis atau penagihan yang memenuhi Pasal 1979-1980 (Pasal 1972)",
+   "2020 sampai Desember 2026 lebih dari 5 tahun, jadi berisiko kedaluwarsa kecuali ada penagihan atau pengakuan",
+   "pihak yang dihadapkan dengan lewat waktu dapat meminta sumpah bahwa utang sudah dibayar (Pasal 1973)"
+  ],
+  "jawaban_acuan": "Tuntutan pengusaha toko atas barang yang diserahkan lewat waktu 5 tahun (Pasal 1971 KUHPerdata), kecuali tercegah oleh pengakuan utang tertulis atau penagihan yang sah (Pasal 1972). Karena sudah lebih dari 5 tahun, tagihan berisiko kedaluwarsa; cari bukti penagihan atau pengakuan dan pertimbangkan meminta sumpah (Pasal 1973)."
+ },
+ {
+  "id": "HO15",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "keluarga",
+  "q": "Ayah saya (Muslim) menghibahkan seluruh rumahnya kepada adik saya tahun lalu, padahal itu satu-satunya harta. Ayah sekarang menyesal. Apakah hibah itu sah, dan bisakah ditarik kembali?",
+  "gold_pasal": [
+   "Pasal 210 KHI",
+   "Pasal 211 KHI",
+   "Pasal 212 KHI"
+  ],
+  "fakta_kunci": [
+   "1/3|sepertiga",
+   "ditarik kembali|menarik kembali",
+   "orang tua kepada anak|orang tua ke anak"
+  ],
+  "elemen": [
+   "hibah paling banyak 1/3 harta, oleh orang berumur minimal 21 tahun dan berakal sehat (Pasal 210 KHI)",
+   "hibah orang tua kepada anak dapat diperhitungkan sebagai warisan (Pasal 211)",
+   "hibah orang tua kepada anak satu-satunya hibah yang dapat ditarik kembali (Pasal 212)",
+   "langkah: musyawarah keluarga, gugatan di Pengadilan Agama"
+  ],
+  "jawaban_acuan": "Hibah dibatasi paling banyak 1/3 harta (Pasal 210 KHI), sehingga hibah seluruh harta dapat dipersoalkan; hibah orang tua kepada anak dapat ditarik kembali (Pasal 212) dan dapat diperhitungkan sebagai warisan (Pasal 211). Sengketa diajukan ke Pengadilan Agama."
+ },
+ {
+  "id": "HO16",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "keluarga",
+  "q": "Almarhum paman (Muslim) tidak punya anak kandung tetapi mengangkat anak secara sah lewat penetapan pengadilan. Saudara-saudara paman bilang anak angkat tidak dapat apa-apa. Benarkah?",
+  "gold_pasal": [
+   "Pasal 209 KHI"
+  ],
+  "fakta_kunci": [
+   "wasiat wajibah",
+   "1/3|sepertiga",
+   "bukan ahli waris|tidak menjadi ahli waris"
+  ],
+  "elemen": [
+   "anak angkat bukan ahli waris menurut KHI",
+   "anak angkat berhak wasiat wajibah paling banyak 1/3 harta bila tidak menerima wasiat (Pasal 209 KHI)",
+   "pengangkatan anak lewat penetapan pengadilan",
+   "sengketa ke Pengadilan Agama"
+  ],
+  "jawaban_acuan": "Tidak sepenuhnya. Anak angkat bukan ahli waris, tetapi berhak wasiat wajibah paling banyak 1/3 harta (Pasal 209 KHI). Bila ditolak, ajukan ke Pengadilan Agama."
+ },
+ {
+  "id": "HO17",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "keluarga",
+  "q": "Suami saya ingin menikah lagi dan meminta saya menandatangani surat persetujuan. Kalau saya menolak, apakah ia tetap bisa menikah lagi secara sah? Apa syaratnya?",
+  "gold_pasal": [
+   "Pasal 3 UU 1/1974",
+   "Pasal 4 UU 1/1974",
+   "Pasal 5 UU 1/1974"
+  ],
+  "fakta_kunci": [
+   "izin pengadilan|izin dari pengadilan|izin Pengadilan",
+   "persetujuan",
+   "adil"
+  ],
+  "elemen": [
+   "asas monogami; poligami hanya dengan izin pengadilan (Pasal 3 UU 1/1974)",
+   "permohonan ke pengadilan di tempat tinggalnya dengan alasan tertentu: istri tidak dapat menjalankan kewajiban, cacat/penyakit, tidak dapat melahirkan (Pasal 4)",
+   "syarat: persetujuan istri, kemampuan menjamin keperluan hidup, jaminan berlaku adil (Pasal 5)",
+   "tanpa izin pengadilan perkawinan tidak dapat dicatat; istri dapat menolak dan pengadilan menilai"
+  ],
+  "jawaban_acuan": "Poligami hanya sah dengan izin pengadilan (Pasal 3 UU 1/1974), dengan alasan dalam Pasal 4 dan syarat Pasal 5: persetujuan istri, kemampuan menafkahi, dan jaminan berlaku adil. Tanpa persetujuan Anda permohonannya sulit dikabulkan."
+ },
+ {
+  "id": "HO18",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "keluarga",
+  "q": "Suami (Muslim) menjatuhkan talak di Pengadilan Agama bulan lalu. Apa saja hak saya sebagai mantan istri yang harus ia bayar, dan bagaimana memastikan ia benar-benar membayarnya?",
+  "gold_pasal": [
+   "Pasal 149 KHI"
+  ],
+  "fakta_kunci": [
+   "iddah",
+   "mut'ah|mutah",
+   "nafkah",
+   "mahar|hadhanah"
+  ],
+  "elemen": [
+   "akibat cerai talak (Pasal 149 KHI): mut'ah yang layak, nafkah, maskan, dan kiswah selama iddah (kecuali nusyuz), melunasi mahar terutang, biaya hadhanah anak",
+   "masa iddah cerai hidup (Pasal 153 KHI)",
+   "SEMA 2/2019: amar dapat mewajibkan pembayaran sebelum suami mengambil akta cerai",
+   "eksekusi bila tidak dibayar"
+  ],
+  "jawaban_acuan": "Menurut Pasal 149 KHI, bekas suami wajib memberi mut'ah, nafkah, maskan, dan kiswah selama iddah (kecuali nusyuz), melunasi mahar terutang, dan biaya hadhanah. Minta hakim mencantumkannya dalam amar; praktik SEMA 2/2019 memungkinkan pembayaran sebelum akta cerai diambil."
+ },
+ {
+  "id": "HO19",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "keluarga",
+  "q": "Saya melahirkan anak dari hubungan tanpa nikah, dan ayah biologisnya menolak bertanggung jawab. Apakah anak saya punya hubungan hukum dengan ayahnya, dan bagaimana membuktikannya?",
+  "gold_pasal": [
+   "Pasal 43 UU 1/1974",
+   "Putusan MK 46/PUU-VIII/2010"
+  ],
+  "fakta_kunci": [
+   "43",
+   "46/PUU-VIII/2010",
+   "DNA|ilmu pengetahuan dan teknologi"
+  ],
+  "elemen": [
+   "anak luar kawin punya hubungan perdata dengan ibu dan keluarga ibu (Pasal 43 ayat (1) UU 1/1974)",
+   "Putusan MK 46/PUU-VIII/2010: juga dengan laki-laki sebagai ayahnya yang dibuktikan dengan ilmu pengetahuan dan teknologi (tes DNA) atau alat bukti lain",
+   "langkah: permohonan atau gugatan ke pengadilan untuk pengakuan dan nafkah anak"
+  ],
+  "jawaban_acuan": "Pasal 43 ayat (1) UU 1/1974 jo. Putusan MK 46/PUU-VIII/2010: anak luar kawin juga punya hubungan perdata dengan ayah biologis yang dapat dibuktikan dengan tes DNA atau alat bukti lain. Ajukan ke pengadilan untuk pengakuan dan nafkah anak."
+ },
+ {
+  "id": "HO20",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "ketenagakerjaan",
+  "q": "Saya karyawan baru 8 bulan dengan gaji Rp3 juta, padahal upah minimum di kota saya Rp4,5 juta (2026). Apakah perusahaan melanggar hukum, dan apa sanksinya?",
+  "gold_pasal": [
+   "Pasal 88E UU 13/2003",
+   "Pasal 185 UU 13/2003"
+  ],
+  "fakta_kunci": [
+   "88E",
+   "185",
+   "upah minimum",
+   "1 (satu) tahun|1 tahun|satu tahun"
+  ],
+  "elemen": [
+   "upah minimum berlaku bagi pekerja dengan masa kerja kurang dari 1 tahun (Pasal 88E ayat (1) UU 13/2003 sebagaimana diubah UU 6/2023)",
+   "pengusaha dilarang membayar di bawah upah minimum (Pasal 88E ayat (2))",
+   "sanksi pidana Pasal 185: penjara 1-4 tahun dan/atau denda Rp100-400 juta, tindak pidana kejahatan",
+   "langkah: bukti slip gaji, adukan ke pengawas ketenagakerjaan, bipartit"
+  ],
+  "jawaban_acuan": "Ya. Upah minimum berlaku untuk masa kerja di bawah 1 tahun dan pengusaha dilarang membayar lebih rendah (Pasal 88E UU 13/2003 diubah UU 6/2023). Pelanggarannya dipidana penjara 1-4 tahun dan/atau denda Rp100-400 juta (Pasal 185). Adukan ke pengawas ketenagakerjaan."
+ },
+ {
+  "id": "HO21",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "ketenagakerjaan",
+  "q": "Saya diterima sebagai karyawan kontrak 1 tahun (PKWT) dengan 3 bulan masa percobaan. Di bulan kedua saya diberhentikan dengan alasan 'tidak lolos masa percobaan' tanpa kompensasi. Apakah itu sah?",
+  "gold_pasal": [
+   "Pasal 58 UU 13/2003",
+   "Pasal 61A UU 13/2003"
+  ],
+  "fakta_kunci": [
+   "masa percobaan",
+   "batal demi hukum",
+   "PKWT|perjanjian kerja waktu tertentu"
+  ],
+  "elemen": [
+   "PKWT tidak dapat mensyaratkan masa percobaan; bila disyaratkan, batal demi hukum dan masa kerja tetap dihitung (Pasal 58 UU 13/2003 sebagaimana diubah UU 6/2023)",
+   "pengakhiran sebelum kontrak berakhir menimbulkan kewajiban ganti rugi/kompensasi; uang kompensasi PKWT (Pasal 61A)",
+   "langkah: bipartit, mediasi, PHI"
+  ],
+  "jawaban_acuan": "Tidak sah. PKWT tidak boleh mensyaratkan masa percobaan; syarat itu batal demi hukum dan masa kerja tetap dihitung (Pasal 58 UU 13/2003 diubah UU 6/2023). Anda berhak atas kompensasi (Pasal 61A) dan ganti rugi pengakhiran dini; tempuh bipartit, mediasi, lalu PHI."
+ },
+ {
+  "id": "HO22",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "ketenagakerjaan",
+  "q": "Setelah kami membentuk serikat pekerja di pabrik (Mei 2026), tiga pengurusnya dimutasi ke cabang terpencil dan satu di-PHK. Apakah ini melanggar hukum?",
+  "gold_pasal": [
+   "Pasal 28 UU 21/2000",
+   "Pasal 43 UU 21/2000"
+  ],
+  "fakta_kunci": [
+   "28",
+   "43",
+   "1 (satu) tahun|1 tahun|satu tahun",
+   "5 (lima) tahun|5 tahun|lima tahun"
+  ],
+  "elemen": [
+   "dilarang menghalang-halangi pembentukan atau kegiatan serikat pekerja dengan PHK, mutasi, menurunkan jabatan, dan sebagainya (Pasal 28 UU 21/2000)",
+   "pidana paling singkat 1 tahun dan paling lama 5 tahun dan/atau denda Rp100-500 juta, tindak pidana kejahatan (Pasal 43)",
+   "langkah: lapor ke polisi/pengawas ketenagakerjaan, perselisihan ke PHI"
+  ],
+  "jawaban_acuan": "Ya. Menghalangi serikat pekerja dengan mutasi atau PHK dilarang Pasal 28 UU 21/2000 dan diancam penjara 1-5 tahun dan/atau denda Rp100-500 juta (Pasal 43), tindak pidana kejahatan. Laporkan dan tempuh perselisihan ke PHI."
+ },
+ {
+  "id": "HO23",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "ketenagakerjaan",
+  "q": "Saya hamil 7 bulan dan bekerja di pabrik. Berapa lama cuti melahirkan saya, apakah tetap digaji, dan apa yang terjadi kalau perusahaan menolak memberikannya?",
+  "gold_pasal": [
+   "Pasal 82 UU 13/2003",
+   "Pasal 185 UU 13/2003"
+  ],
+  "fakta_kunci": [
+   "1,5 (satu setengah) bulan|1,5 bulan|satu setengah bulan",
+   "82",
+   "185"
+  ],
+  "elemen": [
+   "istirahat 1,5 bulan sebelum dan 1,5 bulan sesudah melahirkan (Pasal 82 ayat (1) UU 13/2003)",
+   "keguguran 1,5 bulan (ayat (2))",
+   "upah tetap dibayar selama istirahat",
+   "pelanggaran Pasal 82 dipidana Pasal 185 UU 13/2003 sebagaimana diubah UU 6/2023 (1-4 tahun dan/atau Rp100-400 juta)",
+   "PHK karena hamil dilarang (Pasal 153)"
+  ],
+  "jawaban_acuan": "Istirahat 1,5 bulan sebelum dan 1,5 bulan sesudah melahirkan (Pasal 82 UU 13/2003) dengan upah tetap dibayar. Menolak memberikannya diancam pidana Pasal 185 (1-4 tahun dan/atau Rp100-400 juta); PHK karena hamil dilarang Pasal 153."
+ },
+ {
+  "id": "HO24",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "ketenagakerjaan",
+  "q": "Saya di-PHK karena perusahaan pailit (2026). Kurator bilang hak saya akan dibayar 'nanti setelah kreditor bank'. Apa saja komponen hak saya, termasuk cuti tahunan yang belum saya ambil?",
+  "gold_pasal": [
+   "Pasal 156 UU 13/2003",
+   "Pasal 154A UU 13/2003"
+  ],
+  "fakta_kunci": [
+   "pesangon",
+   "penghargaan masa kerja",
+   "penggantian hak",
+   "cuti tahunan"
+  ],
+  "elemen": [
+   "PHK karena pailit dimungkinkan (Pasal 154A ayat (1) huruf f UU 13/2003 sebagaimana diubah UU 6/2023)",
+   "hak: pesangon, uang penghargaan masa kerja, dan uang penggantian hak (Pasal 156 ayat (1))",
+   "uang penggantian hak meliputi cuti tahunan yang belum diambil dan belum gugur (Pasal 156 ayat (4))",
+   "ajukan tagihan hak pekerja kepada kurator; kedudukan tagihan pekerja dalam kepailitan perlu diverifikasi pada UU 37/2004 dan putusan MK terkait"
+  ],
+  "jawaban_acuan": "PHK karena pailit (Pasal 154A ayat (1) huruf f UU 13/2003 diubah UU 6/2023) tetap mewajibkan pesangon, UPMK, dan uang penggantian hak (Pasal 156 ayat (1)), termasuk cuti tahunan yang belum diambil dan belum gugur (ayat (4)). Ajukan tagihan ke kurator."
+ },
+ {
+  "id": "HO25",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "tun",
+  "q": "Pemda kami menerbitkan Perda retribusi yang menurut saya bertentangan dengan undang-undang. Sementara itu ada juga undang-undang baru yang saya anggap melanggar hak konstitusional saya. Ke mana masing-masing harus diuji, dan siapa yang boleh mengajukan?",
+  "gold_pasal": [
+   "Pasal 9 UU 12/2011",
+   "Pasal 51 UU 24/2003"
+  ],
+  "fakta_kunci": [
+   "Mahkamah Agung",
+   "Mahkamah Konstitusi",
+   "hak konstitusional|kerugian konstitusional",
+   "perorangan"
+  ],
+  "elemen": [
+   "UU terhadap UUD diuji Mahkamah Konstitusi; peraturan di bawah UU (termasuk Perda) terhadap UU diuji Mahkamah Agung (Pasal 9 UU 12/2011)",
+   "pemohon di MK: perorangan WNI, masyarakat hukum adat, badan hukum, lembaga negara yang hak/kewenangan konstitusionalnya dirugikan (Pasal 51 UU 24/2003)",
+   "uraikan kerugian konstitusional yang spesifik"
+  ],
+  "jawaban_acuan": "Perda diuji terhadap UU di Mahkamah Agung, sedangkan UU terhadap UUD di Mahkamah Konstitusi (Pasal 9 UU 12/2011). Di MK, pemohon antara lain perorangan WNI yang hak konstitusionalnya dirugikan (Pasal 51 UU 24/2003)."
+ },
+ {
+  "id": "HO26",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "tun",
+  "q": "Saya sudah tiga bulan mengurus surat di kantor kecamatan, terus dipingpong dan diminta 'uang pelicin'. Saya sudah mengeluh ke camat tapi tidak ada tanggapan. Ke mana saya bisa melapor?",
+  "gold_pasal": [
+   "Pasal 24 UU 37/2008"
+  ],
+  "fakta_kunci": [
+   "Ombudsman",
+   "maladministrasi",
+   "laporan"
+  ],
+  "elemen": [
+   "pelayanan berlarut dan permintaan imbalan adalah maladministrasi yang dapat dilaporkan ke Ombudsman (UU 37/2008)",
+   "syarat laporan: identitas, uraian rinci, sudah disampaikan ke terlapor atau atasannya tanpa penyelesaian (Pasal 24 ayat (1))",
+   "permintaan uang dapat juga merupakan pungli/korupsi yang dilaporkan ke aparat penegak hukum",
+   "simpan bukti"
+  ],
+  "jawaban_acuan": "Laporkan maladministrasi ke Ombudsman (UU 37/2008); syaratnya identitas, uraian rinci, dan sudah mengadu ke terlapor atau atasannya tanpa penyelesaian (Pasal 24 ayat (1)), yang sudah Anda penuhi. Permintaan 'uang pelicin' juga dapat dilaporkan ke penegak hukum."
+ },
+ {
+  "id": "HO27",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "tun",
+  "q": "Komunitas kami ingin berdemonstrasi damai di depan kantor DPRD minggu depan. Apakah perlu izin polisi, kapan harus memberitahu, dan apa isi pemberitahuannya?",
+  "gold_pasal": [
+   "Pasal 10 UU 9/1998"
+  ],
+  "fakta_kunci": [
+   "pemberitahuan",
+   "3 x 24|3x24|tiga kali dua puluh empat",
+   "Polri|polisi"
+  ],
+  "elemen": [
+   "bukan izin, melainkan pemberitahuan tertulis kepada Polri (Pasal 10 ayat (1) UU 9/1998)",
+   "disampaikan oleh yang bersangkutan, pemimpin, atau penanggung jawab kelompok (ayat (2))",
+   "paling lambat 3 x 24 jam sebelum kegiatan (ayat (3))",
+   "isi: maksud dan tujuan, tempat, waktu, bentuk, penanggung jawab, jumlah peserta, dan alat peraga"
+  ],
+  "jawaban_acuan": "Tidak perlu izin, cukup pemberitahuan tertulis kepada Polri (Pasal 10 ayat (1) UU 9/1998) oleh penanggung jawab kelompok, paling lambat 3 x 24 jam sebelum kegiatan (ayat (3)), memuat maksud, tempat, waktu, bentuk, penanggung jawab, dan jumlah peserta."
+ },
+ {
+  "id": "HO28",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "bisnis",
+  "q": "Foto produk hasil jepretan saya diambil dan dipakai oleh toko online lain untuk berjualan tanpa izin (2026). Apa hak saya, dan apakah bisa dipidana?",
+  "gold_pasal": [
+   "Pasal 9 UU 28/2014",
+   "Pasal 113 UU 28/2014",
+   "Pasal 120 UU 28/2014"
+  ],
+  "fakta_kunci": [
+   "hak ekonomi",
+   "113",
+   "aduan",
+   "4 (empat) tahun|4 tahun|empat tahun"
+  ],
+  "elemen": [
+   "pencipta foto memiliki hak ekonomi termasuk penggandaan, pendistribusian, dan pengumuman (Pasal 9 ayat (1) UU 28/2014)",
+   "penggunaan komersial tanpa izin atas hak penggandaan/pendistribusian: Pasal 113 ayat (3), paling lama 4 tahun dan/atau Rp1 miliar",
+   "delik aduan (Pasal 120)",
+   "langkah: somasi, laporan ke platform (takedown), gugatan ganti rugi ke Pengadilan Niaga"
+  ],
+  "jawaban_acuan": "Anda memegang hak ekonomi atas foto (Pasal 9 UU 28/2014). Pemakaian komersial tanpa izin dapat dipidana Pasal 113 ayat (3) (4 tahun dan/atau Rp1 miliar), sebagai delik aduan (Pasal 120). Kirim somasi, minta takedown ke platform, dan gugat ganti rugi."
+ },
+ {
+  "id": "HO29",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "bisnis",
+  "q": "Saya pemegang saham minoritas di sebuah PT. Direktur utama menjual aset perusahaan jauh di bawah harga pasar ke perusahaan milik iparnya, sehingga PT rugi besar. Apakah direktur bisa diminta bertanggung jawab secara pribadi?",
+  "gold_pasal": [
+   "Pasal 97 UU 40/2007"
+  ],
+  "fakta_kunci": [
+   "97",
+   "pribadi",
+   "itikad baik|iktikad baik",
+   "benturan kepentingan|tanggung renteng"
+  ],
+  "elemen": [
+   "direksi wajib menjalankan pengurusan dengan itikad baik dan penuh tanggung jawab (Pasal 97 ayat (2) UU 40/2007)",
+   "anggota direksi bertanggung jawab penuh secara pribadi atas kerugian bila bersalah atau lalai (ayat (3)), tanggung renteng bila lebih dari satu (ayat (4))",
+   "pembelaan business judgment: tidak ada benturan kepentingan, dsb. (ayat (5)); transaksi dengan ipar menunjukkan benturan kepentingan",
+   "pemegang saham minimal 1/10 saham dapat menggugat atas nama perseroan (ayat (6))"
+  ],
+  "jawaban_acuan": "Ya. Direksi wajib beritikad baik (Pasal 97 ayat (2) UU 40/2007) dan bertanggung jawab penuh secara pribadi atas kerugian karena kesalahan atau kelalaiannya (ayat (3)); pembelaan ayat (5) gugur bila ada benturan kepentingan. Pemegang saham dengan minimal 1/10 saham dapat menggugat atas nama perseroan (ayat (6))."
+ },
+ {
+  "id": "HO30",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "bisnis",
+  "q": "Sebuah toko elektronik mengiklankan 'diskon 70%' padahal harga sebelum diskon sudah dinaikkan dulu, sehingga harga akhirnya sama saja. Apakah ini melanggar hukum dan apa sanksinya?",
+  "gold_pasal": [
+   "Pasal 9 UU 8/1999",
+   "Pasal 10 UU 8/1999",
+   "Pasal 62 UU 8/1999"
+  ],
+  "fakta_kunci": [
+   "potongan harga",
+   "62",
+   "5 (lima) tahun|5 tahun|lima tahun"
+  ],
+  "elemen": [
+   "dilarang mengiklankan barang seolah-olah memiliki potongan harga atau membuat pernyataan menyesatkan tentang harga/potongan harga (Pasal 9 ayat (1) huruf a dan Pasal 10 huruf a dan d UU 8/1999)",
+   "pidana Pasal 62 ayat (1): paling lama 5 tahun atau denda paling banyak Rp2 miliar",
+   "langkah: adukan ke BPSK atau Direktorat perlindungan konsumen, laporkan ke polisi"
+  ],
+  "jawaban_acuan": "Melanggar larangan iklan potongan harga yang tidak benar atau menyesatkan (Pasal 9 ayat (1) huruf a dan Pasal 10 UU 8/1999), dengan pidana paling lama 5 tahun atau denda paling banyak Rp2 miliar (Pasal 62 ayat (1))."
+ },
+ {
+  "id": "HO31",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "bisnis",
+  "q": "Saya dan rekan membuat surat perjanjian pinjam-meminjam modal Rp100 juta tanpa meterai. Apakah perjanjiannya tidak sah? Kalau nanti dipakai sebagai bukti di pengadilan bagaimana?",
+  "gold_pasal": [
+   "Pasal 3 UU 10/2020",
+   "Pasal 5 UU 10/2020",
+   "Pasal 1320 KUHPerdata"
+  ],
+  "fakta_kunci": [
+   "sah",
+   "Rp10.000|10.000|sepuluh ribu",
+   "pemeteraian kemudian|dimeteraikan kemudian|alat bukti"
+  ],
+  "elemen": [
+   "sahnya perjanjian ditentukan Pasal 1320 KUHPerdata, bukan oleh meterai",
+   "bea meterai adalah pajak atas dokumen perdata dan dokumen yang dipakai sebagai alat bukti di pengadilan (Pasal 3 UU 10/2020)",
+   "tarif tetap Rp10.000 (Pasal 5)",
+   "bila dipakai sebagai bukti di pengadilan, dilakukan pemeteraian kemudian"
+  ],
+  "jawaban_acuan": "Perjanjian tetap sah bila memenuhi Pasal 1320 KUHPerdata; meterai adalah pajak atas dokumen (Pasal 3 UU 10/2020) dengan tarif Rp10.000 (Pasal 5). Bila nanti dipakai sebagai bukti di pengadilan, dokumen dimeteraikan kemudian."
+ },
+ {
+  "id": "HO32",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "agraria",
+  "q": "Ruko saya berdiri di atas tanah berstatus HGB yang akan berakhir tahun depan. Berapa lama HGB berlaku, bisakah diperpanjang, dan apakah teman saya yang WNA bisa ikut memiliki HGB itu?",
+  "gold_pasal": [
+   "Pasal 35 UU 5/1960",
+   "Pasal 36 UU 5/1960"
+  ],
+  "fakta_kunci": [
+   "30 tahun|30 (tiga puluh) tahun|tiga puluh tahun",
+   "diperpanjang",
+   "warga negara Indonesia|WNI"
+  ],
+  "elemen": [
+   "HGB berlaku paling lama 30 tahun (Pasal 35 ayat (1) UUPA)",
+   "dapat diperpanjang paling lama 20 tahun atas permintaan pemegang hak (ayat (2))",
+   "yang dapat mempunyai HGB hanya WNI dan badan hukum Indonesia (Pasal 36 ayat (1)); WNA tidak dapat",
+   "ajukan perpanjangan sebelum berakhir ke kantor pertanahan"
+  ],
+  "jawaban_acuan": "HGB paling lama 30 tahun dan dapat diperpanjang paling lama 20 tahun (Pasal 35 UUPA). Pemegang HGB hanya WNI dan badan hukum Indonesia (Pasal 36), sehingga WNA tidak bisa ikut memilikinya. Ajukan perpanjangan sebelum hak berakhir."
+ },
+ {
+  "id": "HO33",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "pidana-khusus",
+  "q": "Seseorang membuat akun palsu memakai nama dan foto saya, lalu meminjam uang ke teman-teman saya atas nama saya (Agustus 2026). Pasal apa yang berlaku untuk pelaku?",
+  "gold_pasal": [
+   "Pasal 492 UU 1/2023",
+   "Pasal 65 UU 27/2022",
+   "Pasal 28 UU 1/2024"
+  ],
+  "fakta_kunci": [
+   "492",
+   "penipuan",
+   "data pribadi|identitas"
+  ],
+  "elemen": [
+   "memakai nama palsu atau kedudukan palsu untuk mendapat uang: penipuan Pasal 492 UU 1/2023 (4 tahun atau kategori V)",
+   "memakai data pribadi orang lain (nama, foto) secara melawan hukum: Pasal 65 jo. Pasal 67 UU 27/2022",
+   "dapat juga berita bohong yang merugikan dalam transaksi elektronik (Pasal 28 ayat (1) jo. 45A UU 1/2024)",
+   "langkah: laporkan akun ke platform, umumkan ke kontak, lapor polisi"
+  ],
+  "jawaban_acuan": "Pelaku dapat dijerat penipuan dengan nama palsu Pasal 492 UU 1/2023 dan penggunaan data pribadi orang lain secara melawan hukum Pasal 65 jo. 67 UU 27/2022, serta UU ITE. Laporkan akun ke platform, peringatkan kontak, dan lapor polisi."
+ },
+ {
+  "id": "HO34",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "pidana-khusus",
+  "q": "Mantan pacar saya menyebarkan foto telanjang saya ke grup Telegram setelah kami putus (Juli 2026). Apa jerat hukumnya dan bagaimana menghapus fotonya?",
+  "gold_pasal": [
+   "Pasal 14 UU 12/2022",
+   "Pasal 407 UU 1/2023"
+  ],
+  "fakta_kunci": [
+   "14",
+   "berbasis elektronik",
+   "hapus|penghapusan|takedown"
+  ],
+  "elemen": [
+   "mentransmisikan konten bermuatan seksual tanpa persetujuan: kekerasan seksual berbasis elektronik Pasal 14 ayat (1) UU 12/2022 (4 tahun dan/atau Rp200 juta), delik aduan",
+   "penyebaran pornografi juga Pasal 407 UU 1/2023",
+   "korban berhak atas penghapusan konten; minta platform menurunkan konten dan lapor ke polisi/UPTD PPA",
+   "korban tidak dipidana atas konten miliknya"
+  ],
+  "jawaban_acuan": "Kekerasan seksual berbasis elektronik Pasal 14 ayat (1) UU 12/2022 (4 tahun dan/atau Rp200 juta, delik aduan), dan penyebaran pornografi Pasal 407 UU 1/2023. Simpan bukti, lapor ke polisi atau UPTD PPA, dan minta penghapusan konten ke platform."
+ },
+ {
+  "id": "HO35",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "perdata",
+  "q": "Saya menyewa kios dengan kontrak 3 tahun (sampai 2028). Pemilik menjual kios itu ke orang lain, dan pemilik baru meminta saya keluar bulan depan. Apakah saya harus keluar?",
+  "gold_pasal": [
+   "Pasal 1576 KUHPerdata"
+  ],
+  "fakta_kunci": [
+   "1576",
+   "tidak diputus|tidak memutuskan|tetap berlaku"
+  ],
+  "elemen": [
+   "penjualan barang yang disewa tidak memutus sewa yang dibuat sebelumnya, kecuali diperjanjikan (Pasal 1576 KUHPerdata)",
+   "pemilik baru terikat sampai 2028",
+   "periksa klausul kontrak tentang penjualan",
+   "langkah: tunjukkan kontrak, somasi, gugatan bila dipaksa keluar"
+  ],
+  "jawaban_acuan": "Tidak. Penjualan tidak memutus sewa yang sudah ada kecuali diperjanjikan (Pasal 1576 KUHPerdata), jadi pemilik baru terikat sampai 2028. Periksa klausul kontrak dan tunjukkan kepada pemilik baru."
+ },
+ {
+  "id": "HO36",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "pidana-khusus",
+  "q": "Sopir angkot menyerempet sepeda saya karena ugal-ugalan, saya luka ringan dan sepeda rusak (Oktober 2026). Ia berhenti dan menolong. Apa ancaman pidananya, dan bisakah kami selesaikan damai?",
+  "gold_pasal": [
+   "Pasal 310 UU 22/2009",
+   "Pasal 80 UU 20/2025"
+  ],
+  "fakta_kunci": [
+   "310",
+   "luka ringan",
+   "keadilan restoratif|damai"
+  ],
+  "elemen": [
+   "kelalaian yang menyebabkan korban luka ringan dan kerusakan: Pasal 310 ayat (2) UU 22/2009 (paling lama 1 tahun)",
+   "bila sengaja mengemudi membahayakan: Pasal 311",
+   "keadilan restoratif dimungkinkan (ancaman di bawah 5 tahun, kealpaan) (Pasal 80 UU 20/2025)",
+   "ganti rugi biaya berobat dan perbaikan"
+  ],
+  "jawaban_acuan": "Pasal 310 ayat (2) UU 22/2009 (kelalaian dengan korban luka ringan dan kerusakan; paling lama 1 tahun), atau Pasal 311 bila sengaja membahayakan. Karena ancamannya ringan, keadilan restoratif dimungkinkan (Pasal 80 UU 20/2025) dengan penggantian biaya berobat dan perbaikan."
+ },
+ {
+  "id": "HO37",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "keluarga",
+  "q": "Kakak saya meninggal (Muslim) dan berwasiat agar 1/2 hartanya diberikan ke panti asuhan. Anak-anaknya keberatan. Berapa batas wasiat dan bagaimana kalau ahli waris tidak setuju?",
+  "gold_pasal": [
+   "Pasal 195 KHI"
+  ],
+  "fakta_kunci": [
+   "1/3|sepertiga",
+   "persetujuan|disetujui",
+   "ahli waris"
+  ],
+  "elemen": [
+   "wasiat paling banyak 1/3 harta kecuali semua ahli waris menyetujui (Pasal 195 KHI)",
+   "kelebihan dari 1/3 tidak berlaku tanpa persetujuan ahli waris, jadi panti asuhan menerima 1/3",
+   "pelaksanaan wasiat dilakukan setelah biaya jenazah dan utang",
+   "sengketa ke Pengadilan Agama"
+  ],
+  "jawaban_acuan": "Wasiat paling banyak 1/3 harta kecuali disetujui semua ahli waris (Pasal 195 KHI). Karena anak-anak keberatan, panti asuhan hanya menerima 1/3, setelah biaya jenazah dan utang dilunasi."
+ },
+ {
+  "id": "HO38",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "acara-pidana",
+  "q": "Saya dilaporkan atas tuduhan pencurian yang saya yakin tidak saya lakukan. Polisi menahan saya 2 hari lalu melepas saya, dan penyidikannya akhirnya dihentikan (2026). Bisakah saya menuntut ganti rugi dan pemulihan nama baik?",
+  "gold_pasal": [
+   "Pasal 158 UU 20/2025"
+  ],
+  "fakta_kunci": [
+   "praperadilan",
+   "ganti rugi",
+   "rehabilitasi"
+  ],
+  "elemen": [
+   "praperadilan berwenang memutus ganti rugi dan/atau rehabilitasi bagi orang yang perkaranya dihentikan di tahap penyidikan atau penuntutan (Pasal 158 huruf c UU 20/2025)",
+   "rehabilitasi untuk memulihkan nama baik",
+   "bukti: surat penghentian penyidikan, surat penahanan, kerugian",
+   "advokat"
+  ],
+  "jawaban_acuan": "Bisa. Ajukan praperadilan untuk ganti rugi dan/atau rehabilitasi bagi orang yang perkaranya dihentikan pada tahap penyidikan (Pasal 158 huruf c UU 20/2025), dengan bukti surat penghentian dan penahanan."
+ },
+ {
+  "id": "HO39",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "pidana-khusus",
+  "q": "Suami saya ditangkap karena memakai ganja (sekitar 2 gram untuk diri sendiri), Agustus 2026. Bisakah perkaranya diselesaikan lewat keadilan restoratif atau rehabilitasi, bukan penjara?",
+  "gold_pasal": [
+   "Pasal 127 UU 35/2009",
+   "Pasal 82 UU 20/2025",
+   "Pasal 54 UU 35/2009"
+  ],
+  "fakta_kunci": [
+   "127",
+   "rehabilitasi",
+   "keadilan restoratif|pengguna|penyalah guna"
+  ],
+  "elemen": [
+   "penyalah guna Narkotika Golongan I bagi diri sendiri: Pasal 127 ayat (1) huruf a UU 35/2009, paling lama 4 tahun",
+   "keadilan restoratif dikecualikan untuk narkotika kecuali bagi pengguna atau penyalah guna (Pasal 82 huruf i UU 20/2025)",
+   "wajib rehabilitasi medis dan sosial bagi pecandu (Pasal 54), hakim wajib memperhatikan (Pasal 127 ayat (2)); minta asesmen terpadu",
+   "kepemilikan kini Pasal 609 UU 1/2023"
+  ],
+  "jawaban_acuan": "Sebagai pengguna, ia dapat dijerat Pasal 127 UU 35/2009 (Golongan I paling lama 4 tahun). Keadilan restoratif dimungkinkan karena pengecualian narkotika tidak berlaku bagi pengguna (Pasal 82 huruf i UU 20/2025), dan rehabilitasi wajib diperhatikan (Pasal 54 dan 127 ayat (2)); minta asesmen terpadu."
+ },
+ {
+  "id": "HO40",
+  "gold_diekstrak": true,
+  "jenis": "kasus",
+  "domain": "perdata",
+  "q": "Pembeli rumah saya membatalkan transaksi setelah AJB karena katanya baru tahu ada retakan besar di fondasi yang tidak saya ceritakan. Ia minta uangnya kembali. Apakah ia berhak?",
+  "gold_pasal": [
+   "Pasal 1491 KUHPerdata",
+   "Pasal 1504 KUHPerdata"
+  ],
+  "fakta_kunci": [
+   "cacat tersembunyi",
+   "1504",
+   "penjual"
+  ],
+  "elemen": [
+   "penjual wajib menanggung cacat tersembunyi (Pasal 1491 KUHPerdata)",
+   "cacat tersembunyi yang membuat barang tidak dapat dipakai sesuai tujuan atau mengurangi pemakaian (Pasal 1504)",
+   "pembeli dapat memilih mengembalikan barang dan menuntut kembali harga, atau menahan barang dan meminta pengembalian sebagian harga (Pasal 1507)",
+   "bila penjual mengetahui cacat, wajib ganti biaya, kerugian, dan bunga (Pasal 1508)"
+  ],
+  "jawaban_acuan": "Penjual menanggung cacat tersembunyi (Pasal 1491 dan 1504 KUHPerdata). Pembeli dapat mengembalikan rumah dan menuntut harga kembali atau meminta pengurangan harga (Pasal 1507), dan bila Anda mengetahui cacatnya, juga ganti rugi (Pasal 1508)."
+ }
+]

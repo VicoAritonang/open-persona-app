@@ -1,0 +1,23 @@
+{
+  "sources": 178,
+  "chunks": 7809,
+  "units": 46151,
+  "entities": 44427,
+  "by_kind": {
+    "concept": 9156,
+    "example": 66,
+    "principle": 1525,
+    "procedure": 1134,
+    "reference": 6918,
+    "rule": 27352
+  },
+  "extracted": 7809,
+  "merged": 192,
+  "embedded": 53960,
+  "embed_tokens": 10238917,
+  "Eval": {
+    "cases": 66,
+    "passed": 66,
+    "coverage": 1
+  }
+}
