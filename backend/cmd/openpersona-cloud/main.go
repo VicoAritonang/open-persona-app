@@ -20,6 +20,7 @@ import (
 	"os/signal"
 	"path/filepath"
 	"runtime/debug"
+	"strconv"
 	"strings"
 	"syscall"
 	"time"
@@ -29,12 +30,15 @@ import (
 	"go.vicoworks.com/open-persona/server"
 	"go.vicoworks.com/open-persona/server/rpc"
 
+	"github.com/VicoAritonang/open-persona-app/backend/internal/health"
+	"github.com/VicoAritonang/open-persona-app/backend/internal/worker"
 	"github.com/VicoAritonang/open-persona-app/backend/registry"
+	"github.com/VicoAritonang/open-persona-app/backend/studio"
 )
 
 const usage = `openpersona-cloud - the hosted OpenPersona platform
 
-Server (the always-on tier: streaming, native gRPC, MCP, jobs):
+Server (the always-on tier: streaming, native gRPC, MCP, jobs, the studio API):
   openpersona-cloud serve [-addr :8080] [-packs /var/cache/openpersona]
 
 Registry (packs in Postgres / Neon; URL from NEON_DB_URL):
@@ -53,7 +57,10 @@ Environment: NEON_DB_URL (or OPENPERSONA_REGISTRY_URL, DATABASE_URL),
 OPENPERSONA_REGISTRY_SCHEMA, OPENAI_API_KEY, OPENROUTER_API_KEY,
 OPENPERSONA_CHAT_MODEL, OPENPERSONA_EMBED_MODEL ("off" disables),
 OPENPERSONA_API_KEY (an operator key next to the customer keys),
-OPENPERSONA_CORS_ORIGINS. Read from .env too.
+OPENPERSONA_CORS_ORIGINS, OPENPERSONA_WORKER_FUNCTION (the Lambda function
+that runs async jobs; unset: they run in this process), OPENPERSONA_PREFETCH
+("all", "id,id" or "off"), OPENPERSONA_DB_MAX_CONNS, OPENPERSONA_MAX_TRAININGS,
+OPENPERSONA_TRAIN_CONCURRENCY. Read from .env too.
 `
 
 // version is set at build time: -ldflags "-X main.version=v0.1.0".
@@ -116,24 +123,60 @@ func serve(ctx context.Context, args []string) error {
 	dir := fs.String("packs", filepath.Join(os.TempDir(), "openpersona-packs"), "cache directory packs are pulled into")
 	fs.Parse(args)
 
-	reg, err := openRegistry(ctx)
+	// Many requests at once, each running its independent queries in
+	// parallel: a bigger pool than the CLI's.
+	reg, err := registry.Open(ctx, registry.URLFromEnv(), registry.Options{Schema: os.Getenv("OPENPERSONA_REGISTRY_SCHEMA"), MaxConns: int32(envInt("OPENPERSONA_DB_MAX_CONNS", 16))})
 	if err != nil {
 		return err
 	}
 	defer reg.Close()
+	// Usage events and key last-used times leave the request path: one
+	// goroutine writes them in batches every second.
+	rec := reg.NewRecorder(registry.RecorderOptions{})
+	defer func() {
+		c, cancel := context.WithTimeout(context.Background(), 10*time.Second)
+		defer cancel()
+		rec.Close(c)
+	}()
+	keys := reg.KeyCache(rec, 30*time.Second)
 	cat := &registry.Catalog{Registry: reg, Dir: *dir, Configure: configurePersona}
 	defer cat.Close()
-	srv := &server.Server{Catalog: cat, Auth: reg, Jobs: reg, Usage: reg, Version: buildVersion(),
+	srv := &server.Server{Catalog: cat, Auth: keys, Jobs: reg, Usage: rec, Version: buildVersion(),
 		AllowOrigins: splitList(os.Getenv("OPENPERSONA_CORS_ORIGINS"))}
 	if key := os.Getenv("OPENPERSONA_API_KEY"); key != "" {
-		srv.Auth = server.AnyOf{server.StaticKey(key), reg}
+		srv.Auth = server.AnyOf{server.StaticKey(key), keys}
 	}
 	if model, err := llm.FromEnv("OPENPERSONA_CHAT_MODEL", llm.DefaultChatModel); err == nil {
 		srv.ChatModel = model
 	} else {
 		log.Printf("note: %v; persona chat is disabled", err)
 	}
+	st := &studio.Studio{Registry: reg, ChatModel: srv.ChatModel, Dir: filepath.Join(*dir, "studio")}
+	st.FromEnv()
+	st.OnKeyRevoked = keys.Forget
+	defer st.Close()
+	if fn := os.Getenv("OPENPERSONA_WORKER_FUNCTION"); fn != "" {
+		// Lambda runs jobs and trainings; this instance keeps only the
+		// long-lived connections. Without a usable function or credentials
+		// they run here instead, rather than failing every dispatch.
+		if w, err := worker.Lambda(ctx, fn); err != nil {
+			log.Printf("warning: %v; jobs and trainings run on this instance", err)
+		} else {
+			srv.Dispatch, st.Dispatch = w.Job, w.Training
+			log.Printf("jobs and trainings run on Lambda %s", fn)
+		}
+	}
 	rpc.Mount(srv, rpc.Options{Reflection: true})
+	srv.Mount["/studio/"] = st.Handler()
+	// GET /health (no API key): version, uptime, models, whether Neon answers.
+	hc := health.New("ec2", buildVersion(), reg.Ping)
+	hc.OpenPacks = cat.OpenPacks
+	chatSpec := ""
+	if srv.ChatModel != nil {
+		chatSpec = envOr("OPENPERSONA_CHAT_MODEL", llm.DefaultChatModel)
+	}
+	hc.Models = map[string]string{"chat": chatSpec, "embed": st.EmbedModel, "extract": envOr("OPENPERSONA_EXTRACT_MODEL", llm.DefaultExtractModel)}
+	srv.Mount["GET /health"] = hc
 
 	protocols := new(http.Protocols)
 	protocols.SetHTTP1(true)
@@ -141,16 +184,36 @@ func serve(ctx context.Context, args []string) error {
 	// No WriteTimeout: streamed answers can run for minutes.
 	hs := &http.Server{Addr: *addr, Handler: srv.Handler(), Protocols: protocols,
 		ReadHeaderTimeout: 10 * time.Second, IdleTimeout: 120 * time.Second}
+	stopped := make(chan struct{})
 	go func() {
+		defer close(stopped)
 		<-ctx.Done()
 		shutdown, cancel := context.WithTimeout(context.Background(), 30*time.Second)
 		defer cancel()
-		hs.Shutdown(shutdown)
+		hs.Shutdown(shutdown) // let open streams finish
+		if err := st.Shutdown(shutdown); err != nil {
+			log.Printf("trainings did not stop in time: %v", err)
+		}
 	}()
+	// Open every published persona in the background (OPENPERSONA_PREFETCH,
+	// default "all"), a few at a time, so first requests do not wait for
+	// downloads. Serving starts at once.
+	if ids, ok := prefetchList(envOr("OPENPERSONA_PREFETCH", "all")); ok {
+		go func() {
+			start := time.Now()
+			if err := cat.Prefetch(ctx, ids, 4); err != nil {
+				log.Printf("prefetch: %v", err)
+			}
+			log.Printf("prefetch done in %s", time.Since(start).Round(time.Millisecond))
+		}()
+	}
 	log.Printf("openpersona-cloud %s listening on %s (HTTP + gRPC); packs cached in %s", buildVersion(), *addr, *dir)
 	if err := hs.ListenAndServe(); !errors.Is(err, http.ErrServerClosed) {
 		return err
 	}
+	// ListenAndServe returns as soon as Shutdown starts; wait for streams and
+	// trainings to finish before the deferred closes take the pool away.
+	<-stopped
 	return nil
 }
 
@@ -336,6 +399,33 @@ func keysCmd(ctx context.Context, args []string) error {
 		return fmt.Errorf("unknown keys command %q", args[0])
 	}
 	return nil
+}
+
+// prefetchList parses OPENPERSONA_PREFETCH: "all" (every published
+// persona, as nil) or a comma-separated list of ids.
+func prefetchList(v string) ([]string, bool) {
+	switch v = strings.TrimSpace(v); v {
+	case "", "off", "none":
+		return nil, false
+	case "all", "*":
+		return nil, true
+	}
+	ids := splitList(v)
+	return ids, len(ids) > 0
+}
+
+func envInt(name string, def int) int {
+	if v, err := strconv.Atoi(os.Getenv(name)); err == nil && v > 0 {
+		return v
+	}
+	return def
+}
+
+func envOr(name, def string) string {
+	if v := os.Getenv(name); v != "" {
+		return v
+	}
+	return def
 }
 
 func splitList(s string) []string {

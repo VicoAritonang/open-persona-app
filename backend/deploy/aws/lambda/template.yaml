@@ -2,7 +2,8 @@ AWSTemplateFormatVersion: "2010-09-09"
 Transform: AWS::Serverless-2016-10-31
 Description: >
   OpenPersona hosted API on AWS Lambda: knowledge, chat, async jobs, pack
-  downloads and MCP behind a Function URL. One function serves HTTP and runs
+  downloads, MCP and the studio API (with its training runs) behind a
+  Function URL. One function serves HTTP and runs
   async jobs (it invokes itself with InvocationType=Event). Streaming is
   served by the EC2 deployment (deploy/aws/ec2). Build first: ./build.sh
 
@@ -25,6 +26,18 @@ Parameters:
   ChatModel:
     Type: String
     Default: openrouter:typesafe/jev-router
+  ExtractModel:
+    Type: String
+    Default: openai:gpt-4o-mini
+    Description: Model that compiles sources into knowledge units when the studio trains
+  EmbedModel:
+    Type: String
+    Default: openai:text-embedding-3-small
+  StudioInvite:
+    Type: String
+    NoEcho: true
+    Default: ""
+    Description: Invite code required to sign up in the studio (empty = open sign-up)
   OperatorKey:
     Type: String
     NoEcho: true
@@ -49,8 +62,8 @@ Resources:
       CodeUri: build/
       # 1024 MB buys a full vCPU share: faster pack open and retrieval.
       MemorySize: 1024
-      # Jobs run up to OPENPERSONA_JOB_TIMEOUT inside the same function.
-      Timeout: 600
+      # Jobs (9 min) and studio trainings (14 min) run inside the same function.
+      Timeout: 900
       # Packs are cached in /tmp while the environment is warm (Kora is 14 MB).
       EphemeralStorage:
         Size: 2048
@@ -63,6 +76,9 @@ Resources:
           OPENPERSONA_API_KEY: !Ref OperatorKey
           OPENPERSONA_CORS_ORIGINS: !Ref CorsOrigins
           OPENPERSONA_JOB_TIMEOUT: 9m
+          OPENPERSONA_EXTRACT_MODEL: !Ref ExtractModel
+          OPENPERSONA_EMBED_MODEL: !Ref EmbedModel
+          OPENPERSONA_STUDIO_INVITE: !Ref StudioInvite
       FunctionUrlConfig:
         AuthType: NONE # API keys are checked by the application
         InvokeMode: BUFFERED
@@ -76,7 +92,37 @@ Resources:
               # The function's own ARN, built by name to avoid a circular reference.
               Resource: !Sub arn:aws:lambda:${AWS::Region}:${AWS::AccountId}:function:${FunctionName}
 
+  # The EC2 instance (openpersona-cloud serve) hands its async jobs to this
+  # function. Attach the profile to the instance, then set
+  # OPENPERSONA_WORKER_FUNCTION in /etc/openpersona/openpersona.env.
+  Ec2Role:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: ec2.amazonaws.com }
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore
+      Policies:
+        - PolicyName: invoke-worker
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: lambda:InvokeFunction
+                Resource: !GetAtt Api.Arn
+  Ec2InstanceProfile:
+    Type: AWS::IAM::InstanceProfile
+    Properties:
+      Roles: [!Ref Ec2Role]
+
 Outputs:
   ApiURL:
     Description: Base URL for ClientOptions.BaseURL (or put CloudFront and your domain in front)
     Value: !GetAtt ApiUrl.FunctionUrl
+  Ec2InstanceProfile:
+    Description: Attach to the EC2 instance so it can hand jobs to the function
+    Value: !Ref Ec2InstanceProfile

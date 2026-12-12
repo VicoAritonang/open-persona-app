@@ -7,12 +7,14 @@ It is built on the open-source library [`go.vicoworks.com/open-persona`](https:/
 | Path | |
 |---|---|
 | `registry/` | Postgres (Neon) store: pack versions, API keys, async jobs, usage events; a `server.Catalog` that pulls packs on demand |
+| `studio/` | The web app's API under `/studio/v1/`: accounts and sessions, persona projects, sources, training runs (async, on Lambda), versions, units, playground, evaluation, keys, usage |
+| `internal/worker/` | Hands jobs and trainings to the Lambda function (async invoke), from either tier |
 | `cmd/openpersona-lambda/` | The API on AWS Lambda (HTTP, Connect RPC, and the async job worker) |
 | `cmd/openpersona-cloud/` | The always-on server for EC2 (streaming, native gRPC), and the operator CLI: registry, push/pull, API keys |
 | `deploy/aws/` | SAM template for Lambda; systemd unit, install script and Caddyfile for EC2 |
 | `docs/` | [HOSTING.md](docs/HOSTING.md) (architecture, deployment), [REGISTRY.md](docs/REGISTRY.md) (schema, commands) |
 
-The web app's "studio" API (training, evaluation, publishing from the browser) will live here too; see [../web/README.md](../web/README.md).
+The studio API serves the web app ([../web](../web)); it is mounted on both tiers, so ordinary calls and training go to Lambda and the playground's streamed answers to EC2.
 
 ## Develop
 
@@ -22,7 +24,7 @@ go test ./...
 go run ./cmd/openpersona-cloud registry status     # needs NEON_DB_URL in .env (see .env.example)
 ```
 
-The registry tests run against Postgres only when `OPENPERSONA_TEST_REGISTRY_URL` is set; otherwise they are skipped.
+The registry and studio end-to-end tests run against Postgres only when `OPENPERSONA_TEST_REGISTRY_URL` is set, each in a throwaway schema; otherwise they are skipped.
 
 ## The library dependency
 

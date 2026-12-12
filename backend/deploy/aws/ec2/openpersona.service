@@ -12,6 +12,7 @@ Restart=always
 RestartSec=2
 # A t3.small has 2 GB: keep the Go heap well inside it.
 Environment=GOMEMLIMIT=1200MiB
+LimitNOFILE=65536
 # Hardening
 NoNewPrivileges=true
 ProtectSystem=strict

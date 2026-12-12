@@ -69,6 +69,10 @@ func URLFromEnv() string {
 // Options configures Open.
 type Options struct {
 	Schema string // default DefaultSchema
+	// MaxConns caps the connection pool (default 4). A long-running server
+	// that runs a request's independent queries in parallel wants more; one
+	// Lambda environment serves one request at a time and needs few.
+	MaxConns int32
 }
 
 // Registry is a connection pool to the registry database. It is safe for
@@ -106,6 +110,9 @@ func Open(ctx context.Context, url string, opt Options) (*Registry, error) {
 		cfg.ConnConfig.ConnectTimeout = 30 * time.Second // a suspended Neon compute takes a few seconds to wake
 	}
 	cfg.MaxConns = 4
+	if opt.MaxConns > 0 {
+		cfg.MaxConns = opt.MaxConns
+	}
 	pool, err := pgxpool.NewWithConfig(ctx, cfg)
 	if err != nil {
 		return nil, fmt.Errorf("registry: connect: %w", err)
@@ -117,11 +124,21 @@ func Open(ctx context.Context, url string, opt Options) (*Registry, error) {
 	return &Registry{pool: pool, schema: pgx.Identifier{name}.Sanitize(), name: name}, nil
 }
 
+// Ping checks that the database answers.
+func (r *Registry) Ping(ctx context.Context) error { return r.pool.Ping(ctx) }
+
 // Close releases the pool.
 func (r *Registry) Close() { r.pool.Close() }
 
 // q qualifies table names in a statement with the registry's schema.
 func (r *Registry) q(sql string) string { return strings.ReplaceAll(sql, "{{schema}}", r.schema) }
+
+// Pool is the connection pool, for stores that keep their tables in the
+// registry's schema (the studio). Qualify their statements with Q.
+func (r *Registry) Pool() *pgxpool.Pool { return r.pool }
+
+// Q replaces {{schema}} in a statement with the registry's schema.
+func (r *Registry) Q(sql string) string { return r.q(sql) }
 
 // Migrate creates or upgrades the registry schema and returns the
 // migrations it applied. It is safe to run concurrently and repeatedly.
@@ -195,7 +212,7 @@ func (r *Registry) Migrate(ctx context.Context) ([]int, error) {
 
 // migrationMarkers names, per migration, the last table it creates: its
 // presence means the migration already ran.
-var migrationMarkers = map[int]string{1: "persona_units", 2: "usage_events"}
+var migrationMarkers = map[int]string{1: "persona_units", 2: "usage_events", 3: "trainings"}
 
 func (r *Registry) appliedMigrations(ctx context.Context, db interface {
 	Query(context.Context, string, ...any) (pgx.Rows, error)
