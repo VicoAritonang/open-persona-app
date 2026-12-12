@@ -1,0 +1,56 @@
+# The whole OpenPersona lab on your machine: Postgres, the backend (studio
+# and serving API) and the web app.
+#
+#   cp .env.docker.example .env     # add a model key for training and chat
+#   docker compose up --build
+#
+# The lab: http://localhost:3000 (sign-up invite code: local, or
+# OPENPERSONA_STUDIO_INVITE). The API: http://localhost:8080 (HTTP, gRPC, MCP).
+
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: openpersona
+      POSTGRES_PASSWORD: openpersona
+      POSTGRES_DB: openpersona
+    volumes:
+      - db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U openpersona -d openpersona"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  backend:
+    build: ./backend
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      OPENPERSONA_REGISTRY_URL: postgres://openpersona:openpersona@db:5432/openpersona?sslmode=disable
+      OPENPERSONA_STUDIO_INVITE: ${OPENPERSONA_STUDIO_INVITE:-local}
+      OPENPERSONA_CORS_ORIGINS: http://localhost:3000
+    ports:
+      - "8080:8080"
+    volumes:
+      - packs:/home/op/packs
+    depends_on:
+      db:
+        condition: service_healthy
+
+  web:
+    build: ./web
+    environment:
+      OPENPERSONA_API_URL: http://backend:8080
+      OPENPERSONA_STREAM_URL: http://backend:8080
+      # Session cookies over plain http://localhost.
+      OPENPERSONA_INSECURE_COOKIES: "1"
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+volumes:
+  db:
+  packs:

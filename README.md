@@ -12,13 +12,13 @@ app/
 
 | Part | State | Docs |
 |---|---|---|
-| [`backend/`](backend) | Running: serves personas (knowledge, chat, streaming, async jobs, pack download, MCP, gRPC), the Neon registry, API keys, usage | [backend/README.md](backend/README.md), [HOSTING](backend/docs/HOSTING.md), [REGISTRY](backend/docs/REGISTRY.md) |
-| [`web/`](web) | Planned | [web/README.md](web/README.md) |
+| [`backend/`](backend) | Running: serves personas (knowledge, chat, streaming, async jobs, pack download, MCP, gRPC), the studio API (accounts, sources, training jobs, evaluation, publishing, keys), the Neon registry | [backend/README.md](backend/README.md), [HOSTING](backend/docs/HOSTING.md), [REGISTRY](backend/docs/REGISTRY.md) |
+| [`web/`](web) | Running: the Lab, a Next.js app on Vercel | [web/README.md](web/README.md) |
 
 ## How the parts fit
 
 ```
- browser ──► web/ ──► backend/ "studio" API (planned): projects, sources, training jobs, eval, publish
+ browser ──► web/ ──► backend/ studio API: projects, sources, training jobs, eval, publish
                          │
                          ├── trains with the library's persona.Trainer, writes a .persona pack
                          ├── stores every version in the registry (Neon)
@@ -27,6 +27,17 @@ app/
 ```
 
 The serving API is the library's contract (`/v1`, `openpersona.v1`), so customers can also run a downloaded pack locally with the library, unchanged.
+
+## Run the whole lab locally (Docker)
+
+The hosted service is switched on only for demos; everything it does also runs on one machine:
+
+```sh
+cp .env.docker.example .env      # a model key for training and chat
+docker compose up --build        # Postgres + backend + web
+```
+
+The lab is at http://localhost:3000 (sign-up invite code `local`, or `OPENPERSONA_STUDIO_INVITE`), the API at http://localhost:8080 (HTTP, gRPC, MCP). The backend migrates its schema on every start.
 
 ## Development
 
